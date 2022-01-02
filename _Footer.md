@@ -1,1 +1,1 @@
-OmeCord - 1.0 || Copyright © 2020 - 2021 by OmeCord to present. All rights reserved!
+OmeCord - 1.0 || Copyright © 2020 - 2022 by OmeCord([SageSphinx63920](https://sagesphinx63920.dev)) to present. All rights reserved!
